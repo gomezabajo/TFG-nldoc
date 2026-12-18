@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<nldoc:Corpus xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="es_mr3_sinonimos" language="es" familyId="es_mr3_sinonimos" transformationValid="false" caseId="es_mr3_sinonimos_followup" variantKind="FOLLOWUP" mrId="mr3_sinonimos" sourceText="El profesor explica la lección a los alumnos." text="El docente explica la lección a los alumnos." modifiedSpans="[[3,4],[5,6],[7,10]]" mutationApplied="true" transformationNotes="Illustrative only; review before counting in the experiment." />

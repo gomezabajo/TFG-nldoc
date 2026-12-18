@@ -1,0 +1,3 @@
+# Standalone independent spaCy adapter (no tfgmt or sentence-transformers dependency)
+spacy==3.8.16
+numpy==1.26.4

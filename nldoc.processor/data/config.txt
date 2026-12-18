@@ -1,0 +1,14 @@
+# nldoc.processor: UTF-8 key=value, paths relative to this project.
+# Set python.executable to the actual virtual-environment python.exe.
+# Example: python.executable=.venv/Scripts/python.exe
+python.executable=.venv/Scripts/python
+adapter.path=nlp_gotten_adapter.py
+
+# Select spaCy model using each MetamorphicCase.language, not its filename.
+# Download all models you intend to use into the configured Python environment.
+spacy.model.es=es_core_news_sm
+spacy.model.en=en_core_web_sm
+
+# Optional JSON audit directory, empty to disable.
+audit.directory=
+timeout.seconds=180

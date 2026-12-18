@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="en_mr2_numeros" caseId="en_mr2_numeros_followup" familyId="en_mr2_numeros" corpusId="illustrative-2026" language="en" mrId="mr2_numeros" transformationValid="false" mutationApplied="true" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" operator="NUMERIC_REPLACEMENT" notes="Exact tfgmt.tfgmt.mutadores.gramaticales.numeros output for flores_dev_0047, intensity=1, seed=1838997123; applicability still requires review.">
+  <source role="SOURCE" text="250 years later, Guinness has grown to a global business that turns over 10 billion euros (US$14.7 billion) every year." language="en" />
+  <followup role="FOLLOWUP" text="250 years later, Guinness has grown to a global business that turns over 72 billion euros (US$14.7 billion) every year." language="en" />
+  <mutation operator="NUMERIC_REPLACEMENT" applied="true" validInContext="false" intensity="1" seed="1838997123" notes="Exact tfgmt.tfgmt.mutadores.gramaticales.numeros output for flores_dev_0047, intensity=1, seed=1838997123; applicability still requires review.">
+    <edits start="73" end="75" operation="NUMERIC_REPLACEMENT" />
+  </mutation>
+  <provenance dataset="TFG illustrative fixtures" sampleId="en_mr2_numeros" language="en" generator="Exact tfgmt.tfgmt.mutadores.gramaticales.numeros output for flores_dev_0047, intensity=1, seed=1838997123; applicability still requires review." />
+</nldoc:MetamorphicCase>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="en_mr9_segmentacion" caseId="en_mr9_segmentacion_followup" familyId="en_mr9_segmentacion" corpusId="legacy-corpus-migration" documentId="" language="en" mrId="mr9_segmentacion" operator="SEGMENTATION" mutationApplied="true" transformationValid="false" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" notes="MIGRATED UNREVIEWED from en_mr9_segmentacion_followup.model. Original modifiedSpans='[[60,63]]'; recomputed from text. Original notes='Exact tfgmt.tfgmt.mutadores.gramaticales.segmentacion output for flores_dev_0057, intensity=1, seed=3575691750; applicability still requires review.'. Review transformation, offsets, semantics and judge evidence before use.">
+  <source role="SOURCE" text="&quot;If it becomes commercial, we should have it. That is, there's no in-principle objection to nuclear energy&quot; Mr Costello said." language="en" />
+  <followup role="FOLLOWUP" text="&quot;If it becomes commercial, we should have it. That is, there is no in-principle objection to nuclear energy&quot; Mr Costello said." language="en" />
+  <mutation operator="SEGMENTATION" intensity="1.0" seed="2026" applied="true" validInContext="false">
+    <edits start="55" end="63" operation="SEGMENTATION" />
+  </mutation>
+  <provenance dataset="Legacy nldoc Corpus fixtures" datasetVersion="" language="en" licence="" sourceURI="" split="" sampleId="en_mr9_segmentacion_followup" generator="migrate_legacy_cases.py (migration only; no oracle)" generatorVersion="" reviewer="" reviewDate="" />
+</nldoc:MetamorphicCase>

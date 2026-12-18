@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<nldoc:Corpus xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="negation-experiment" language="es" caseId="negation_followup" familyId="negation" variantKind="NEGATION" text="El informe no es claro ni útil para el cliente." transformationValid="true" transformationNotes="Explicit negation token no inserted; ni changes coordination."/>

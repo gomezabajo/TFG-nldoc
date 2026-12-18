@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="en_mr8_tildes" caseId="en_mr8_tildes_followup" familyId="en_mr8_tildes" corpusId="illustrative-2026" language="en" mrId="mr8_tildes" transformationValid="false" mutationApplied="true" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" operator="ORTHOGRAPHIC_NOISE" notes="Exact tfgmt.tfgmt.mutadores.formato.ortografia output for flores_dev_0004, intensity=25, seed=2091529100; applicability still requires review.">
+  <source role="SOURCE" text="The pilot was identified as Squadron Leader Dilokrit Pattavee." language="en" />
+  <followup role="FOLLOWUP" text="The piolt was identified as Squadron Laeder Dilokrit Pattavee." language="en" />
+  <mutation operator="ORTHOGRAPHIC_NOISE" applied="true" validInContext="false" intensity="25" seed="2091529100" notes="Exact tfgmt.tfgmt.mutadores.formato.ortografia output for flores_dev_0004, intensity=25, seed=2091529100; applicability still requires review.">
+    <edits start="4" end="9" operation="ORTHOGRAPHIC_NOISE" />
+    <edits start="37" end="43" operation="ORTHOGRAPHIC_NOISE" />
+  </mutation>
+  <provenance dataset="TFG illustrative fixtures" sampleId="en_mr8_tildes" language="en" generator="Exact tfgmt.tfgmt.mutadores.formato.ortografia output for flores_dev_0004, intensity=25, seed=2091529100; applicability still requires review." />
+</nldoc:MetamorphicCase>

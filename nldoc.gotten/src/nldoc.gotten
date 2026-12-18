@@ -1,0 +1,91 @@
+metamodel nldoc "/nldoc.gotten/model/nldoc.ecore" with c1
+models "/nldoc.gotten/model/mrcases"
+
+// Each model is a complete source/follow-up/optional-control experimental case.
+// The processor extracts raw aligned spaCy features. Gotten, NOT Python, defines each oracle.
+// Cases with false antecedents must be excluded from coverage; implication is vacuously true.
+
+nldoc input Features {
+    context MetamorphicCase def: RelationId: String = mrId
+    context MetamorphicCase def: Language: String = language
+    context MetamorphicCase def: Family: String = familyId
+    context MetamorphicCase def: ValidTransformation: Boolean = transformationValid
+    context MetamorphicCase def: MutationApplied: Boolean = mutationApplied
+    context MetamorphicCase def: Operation: String = operator
+    context MetamorphicCase def: JudgeApproved: Boolean = judgeApproved
+    context MetamorphicCase def: JudgeControl: Double = judgeControl
+    context MetamorphicCase def: JudgeContrast: Double = judgeContrast
+    context MetamorphicCase def: JudgeDelta: Double = judgeDelta
+}
+
+output Features {
+    ComparedPosSource: Set
+    ComparedPosFollowup: Set
+    ComparedDepsSource: Set
+    ComparedDepsFollowup: Set
+    ComparedHeadsSource: Set
+    ComparedHeadsFollowup: Set
+    SourceEntitiesProjected: Set
+    FollowupEntitiesInTarget: Set
+    FollowupEntitiesProjected: Set
+    SourceEntitiesInOrigin: Set
+    AlignedCount: Int
+    UnalignedSource: Int
+    UnalignedFollowup: Int
+    HasPOS: Boolean
+    HasDependencies: Boolean
+    HasNER: Boolean
+    HasDocumentVectors: Boolean
+    SimilarityControl: Double
+    SimilarityContrast: Double
+    ProcessingTimeMs: Double
+    SourceOOVTokens: Set
+    FollowupOOVTokens: Set
+    SourceLemmaTokens: Set
+    FollowupLemmaTokens: Set
+    SourceNounChunkCount: Int
+    FollowupNounChunkCount: Int
+    SourceTokenCount: Int
+    FollowupTokenCount: Int
+    HasAlignedTokens: Boolean
+}
+
+Processor {
+    Name: String
+    Version: String
+}
+
+MetamorphicRelations {
+    // mr1a_espacios input precondition and independent spaCy-output property
+    MR1 = [ ((RelationId(c1) == 'mr1a_espacios') and (Operation(c1) == 'SPACE_INSERTION') and ValidTransformation(c1) and MutationApplied(c1) and HasPOS(c1) and HasDependencies(c1) and HasAlignedTokens(c1) and HasNER(c1)) implies ((ComparedPosSource(c1) == ComparedPosFollowup(c1)) and (ComparedDepsSource(c1) == ComparedDepsFollowup(c1)) and (ComparedHeadsSource(c1) == ComparedHeadsFollowup(c1)) and (SourceEntitiesProjected(c1) == FollowupEntitiesInTarget(c1)) and (FollowupEntitiesProjected(c1) == SourceEntitiesInOrigin(c1))) ]
+
+    // mr1b_mayusculas input precondition and independent spaCy-output property
+    MR2 = [ ((RelationId(c1) == 'mr1b_mayusculas') and (Operation(c1) == 'CASE_CHANGE') and ValidTransformation(c1) and MutationApplied(c1) and HasPOS(c1) and HasDependencies(c1) and HasAlignedTokens(c1) and HasNER(c1)) implies ((ComparedPosSource(c1) == ComparedPosFollowup(c1)) and (ComparedDepsSource(c1) == ComparedDepsFollowup(c1)) and (ComparedHeadsSource(c1) == ComparedHeadsFollowup(c1)) and (SourceEntitiesProjected(c1) == FollowupEntitiesInTarget(c1)) and (FollowupEntitiesProjected(c1) == SourceEntitiesInOrigin(c1))) ]
+
+    // mr2_numeros input precondition and independent spaCy-output property
+    MR3 = [ ((RelationId(c1) == 'mr2_numeros') and (Operation(c1) == 'NUMERIC_REPLACEMENT') and ValidTransformation(c1) and MutationApplied(c1) and HasPOS(c1) and HasDependencies(c1) and HasAlignedTokens(c1)) implies ((ComparedPosSource(c1) == ComparedPosFollowup(c1)) and (ComparedDepsSource(c1) == ComparedDepsFollowup(c1)) and (ComparedHeadsSource(c1) == ComparedHeadsFollowup(c1))) ]
+
+    // mr3_sinonimos input precondition and independent spaCy-output property
+    MR4 = [ ((RelationId(c1) == 'mr3_sinonimos') and (Operation(c1) == 'SYNONYM_REPLACEMENT') and ValidTransformation(c1) and MutationApplied(c1) and HasPOS(c1) and HasDependencies(c1) and HasAlignedTokens(c1)) implies ((ComparedPosSource(c1) == ComparedPosFollowup(c1)) and (ComparedDepsSource(c1) == ComparedDepsFollowup(c1)) and (ComparedHeadsSource(c1) == ComparedHeadsFollowup(c1))) ]
+
+    // mr4_antonimos input precondition and independent spaCy-output property
+    MR5 = [ ((RelationId(c1) == 'mr4_antonimos') and (Operation(c1) == 'ANTONYM_CONTRAST') and ValidTransformation(c1) and MutationApplied(c1) and JudgeApproved(c1) and (JudgeControl(c1) - JudgeContrast(c1) >= JudgeDelta(c1)) and HasDocumentVectors(c1)) implies (SimilarityControl(c1) > SimilarityContrast(c1)) ]
+
+    // mr5_polisemia input precondition and independent spaCy-output property
+    MR6 = [ ((RelationId(c1) == 'mr5_polisemia') and (Operation(c1) == 'POLYSEMY_CONTRAST') and ValidTransformation(c1) and MutationApplied(c1) and JudgeApproved(c1) and (JudgeControl(c1) - JudgeContrast(c1) >= JudgeDelta(c1)) and HasDocumentVectors(c1)) implies (SimilarityControl(c1) > SimilarityContrast(c1)) ]
+
+    // mr6_negacion input precondition and independent spaCy-output property
+    MR7 = [ ((RelationId(c1) == 'mr6_negacion') and (Operation(c1) == 'NEGATION_CONTRAST') and ValidTransformation(c1) and MutationApplied(c1) and JudgeApproved(c1) and (JudgeControl(c1) - JudgeContrast(c1) >= JudgeDelta(c1)) and HasDocumentVectors(c1)) implies (SimilarityControl(c1) > SimilarityContrast(c1)) ]
+
+    // mr7_ambiguedad input precondition and independent spaCy-output property
+    MR8 = [ ((RelationId(c1) == 'mr7_ambiguedad') and (Operation(c1) == 'AMBIGUITY_CONTRAST') and ValidTransformation(c1) and MutationApplied(c1) and JudgeApproved(c1) and (JudgeControl(c1) - JudgeContrast(c1) >= JudgeDelta(c1)) and HasDocumentVectors(c1)) implies (SimilarityControl(c1) > SimilarityContrast(c1)) ]
+
+    // mr8_tildes input precondition and independent spaCy-output property
+    MR9 = [ ((RelationId(c1) == 'mr8_tildes') and (Operation(c1) == 'ORTHOGRAPHIC_NOISE') and ValidTransformation(c1) and MutationApplied(c1) and HasPOS(c1) and HasDependencies(c1) and HasAlignedTokens(c1) and HasNER(c1)) implies ((ComparedPosSource(c1) == ComparedPosFollowup(c1)) and (ComparedDepsSource(c1) == ComparedDepsFollowup(c1)) and (ComparedHeadsSource(c1) == ComparedHeadsFollowup(c1)) and (SourceEntitiesProjected(c1) == FollowupEntitiesInTarget(c1)) and (FollowupEntitiesProjected(c1) == SourceEntitiesInOrigin(c1))) ]
+
+    // mr9_segmentacion input precondition and independent spaCy-output property
+    MR10 = [ ((RelationId(c1) == 'mr9_segmentacion') and (Operation(c1) == 'SEGMENTATION') and ValidTransformation(c1) and MutationApplied(c1) and HasPOS(c1) and HasDependencies(c1) and HasAlignedTokens(c1)) implies ((ComparedPosSource(c1) == ComparedPosFollowup(c1)) and (ComparedDepsSource(c1) == ComparedDepsFollowup(c1)) and (ComparedHeadsSource(c1) == ComparedHeadsFollowup(c1))) ]
+
+    // mr10_infrecuente input precondition and independent spaCy-output property
+    MR11 = [ ((RelationId(c1) == 'mr10_infrecuente') and (Operation(c1) == 'RARE_SYNONYM') and ValidTransformation(c1) and MutationApplied(c1) and HasPOS(c1) and HasDependencies(c1) and HasAlignedTokens(c1)) implies ((ComparedPosSource(c1) == ComparedPosFollowup(c1)) and (ComparedDepsSource(c1) == ComparedDepsFollowup(c1)) and (ComparedHeadsSource(c1) == ComparedHeadsFollowup(c1))) ]
+}

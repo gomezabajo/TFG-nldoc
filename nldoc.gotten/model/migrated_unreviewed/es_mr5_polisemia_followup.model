@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="es_mr5_polisemia" caseId="es_mr5_polisemia_followup" familyId="es_mr5_polisemia" corpusId="legacy-corpus-migration" documentId="" language="es" mrId="mr5_polisemia" operator="POLYSEMY_CONTRAST" mutationApplied="true" transformationValid="false" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" notes="MIGRATED UNREVIEWED from es_mr5_polisemia_followup.model. Original modifiedSpans='[[0,2],[3,4],[7,8],[21,32],[37,41],[42,44],[47,51],[53,53],[55,56],[57,63]]'; recomputed from text. Original notes='Sourced directly from the TFG controlled triplet mr5_banco; judge margin checked at runtime.'. Review transformation, offsets, semantics and judge evidence before use.">
+  <source role="SOURCE" text="Abrí una cuenta en el banco para ahorrar dinero y pedir una tarjeta." language="es" />
+  <followup role="FOLLOWUP" text="Me senté en el banco del parque para descansar y leer tranquilo." language="es" />
+  <control role="CONTROL" text="Fui al banco a abrir una cuenta para ahorrar y solicitar una tarjeta." language="es" />
+  <mutation operator="POLYSEMY_CONTRAST" intensity="1.0" seed="2026" applied="true" validInContext="false">
+    <edits start="0" end="2" operation="POLYSEMY_CONTRAST" />
+    <edits start="3" end="8" operation="POLYSEMY_CONTRAST" />
+    <edits start="21" end="32" operation="POLYSEMY_CONTRAST" />
+    <edits start="37" end="46" operation="POLYSEMY_CONTRAST" />
+    <edits start="49" end="53" operation="POLYSEMY_CONTRAST" />
+    <edits start="54" end="64" operation="POLYSEMY_CONTRAST" />
+  </mutation>
+  <judge model="unspecified" scoreControl="0.0" scoreContrast="0.0" margin="0.05" approved="false" />
+  <provenance dataset="Legacy nldoc Corpus fixtures" datasetVersion="" language="es" licence="" sourceURI="" split="" sampleId="es_mr5_polisemia_followup" generator="migrate_legacy_cases.py (migration only; no oracle)" generatorVersion="" reviewer="" reviewDate="" />
+</nldoc:MetamorphicCase>

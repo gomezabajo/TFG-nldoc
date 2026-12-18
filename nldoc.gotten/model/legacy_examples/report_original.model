@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<nldoc:Corpus xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="report-experiment" language="es" caseId="report_original" familyId="report" variantKind="ORIGINAL" text="El informe de Carlos es bueno y claro para el cliente." transformationValid="true"/>

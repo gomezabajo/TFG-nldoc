@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="en_mr4_antonimos" caseId="en_mr4_antonimos_followup" familyId="en_mr4_antonimos" corpusId="illustrative-2026" language="en" mrId="mr4_antonimos" transformationValid="false" mutationApplied="true" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" operator="ANTONYM_CONTRAST" notes="Illustrative only; review before counting in the experiment.">
+  <source role="SOURCE" text="The room is large and bright." language="en" />
+  <followup role="FOLLOWUP" text="The room is small and bright." language="en" />
+  <control role="CONTROL" text="The chamber is large and bright." language="en" />
+  <mutation operator="ANTONYM_CONTRAST" applied="true" validInContext="false" intensity="1.0" seed="2026" notes="Illustrative only; review before counting in the experiment.">
+    <edits start="12" end="15" operation="ANTONYM_CONTRAST" />
+    <edits start="16" end="17" operation="ANTONYM_CONTRAST" />
+  </mutation>
+  <judge model="sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2" scoreControl="0" scoreContrast="0" margin="0.05" approved="false" notes="No judge scores: supply independently before running MR." />
+  <provenance dataset="TFG illustrative fixtures" sampleId="en_mr4_antonimos" language="en" generator="Illustrative only; review before counting in the experiment." />
+</nldoc:MetamorphicCase>

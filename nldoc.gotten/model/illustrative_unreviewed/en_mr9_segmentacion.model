@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="en_mr9_segmentacion" caseId="en_mr9_segmentacion_followup" familyId="en_mr9_segmentacion" corpusId="illustrative-2026" language="en" mrId="mr9_segmentacion" transformationValid="false" mutationApplied="true" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" operator="SEGMENTATION" notes="Exact tfgmt.tfgmt.mutadores.gramaticales.segmentacion output for flores_dev_0057, intensity=1, seed=3575691750; applicability still requires review.">
+  <source role="SOURCE" text="&quot;If it becomes commercial, we should have it. That is, there's no in-principle objection to nuclear energy&quot; Mr Costello said." language="en" />
+  <followup role="FOLLOWUP" text="&quot;If it becomes commercial, we should have it. That is, there is no in-principle objection to nuclear energy&quot; Mr Costello said." language="en" />
+  <mutation operator="SEGMENTATION" applied="true" validInContext="false" intensity="1" seed="3575691750" notes="Exact tfgmt.tfgmt.mutadores.gramaticales.segmentacion output for flores_dev_0057, intensity=1, seed=3575691750; applicability still requires review.">
+    <edits start="60" end="63" operation="SEGMENTATION" />
+  </mutation>
+  <provenance dataset="TFG illustrative fixtures" sampleId="en_mr9_segmentacion" language="en" generator="Exact tfgmt.tfgmt.mutadores.gramaticales.segmentacion output for flores_dev_0057, intensity=1, seed=3575691750; applicability still requires review." />
+</nldoc:MetamorphicCase>

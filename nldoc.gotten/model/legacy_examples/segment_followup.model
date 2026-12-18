@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<nldoc:Corpus xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="segment-experiment" language="es" caseId="segment_followup" familyId="segment" variantKind="SEGMENTATION_SAFE" text="La empresa abrió una oficina en Sevilla.&#10;El equipo llegó después." transformationValid="true" transformationNotes="Whitespace after a sentence boundary changed; grammar preserved."/>

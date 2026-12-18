@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="es_mr10_infrecuente" caseId="es_mr10_infrecuente_followup" familyId="es_mr10_infrecuente" corpusId="illustrative-2026" language="es" mrId="mr10_infrecuente" transformationValid="false" mutationApplied="true" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" operator="RARE_SYNONYM" notes="Illustrative only; review before counting in the experiment.">
+  <source role="SOURCE" text="El profesor explica la lección a los alumnos." language="es" />
+  <followup role="FOLLOWUP" text="El docente explica la lección a los alumnos." language="es" />
+  <mutation operator="RARE_SYNONYM" applied="true" validInContext="false" intensity="1.0" seed="2026" notes="Illustrative only; review before counting in the experiment.">
+    <edits start="3" end="4" operation="RARE_SYNONYM" />
+    <edits start="5" end="6" operation="RARE_SYNONYM" />
+    <edits start="7" end="10" operation="RARE_SYNONYM" />
+  </mutation>
+  <provenance dataset="TFG illustrative fixtures" sampleId="es_mr10_infrecuente" language="es" generator="Illustrative only; review before counting in the experiment." />
+</nldoc:MetamorphicCase>

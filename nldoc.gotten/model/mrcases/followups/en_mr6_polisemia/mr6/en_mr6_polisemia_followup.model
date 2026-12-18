@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="en_mr5_polisemia" caseId="en_mr5_polisemia_followup" familyId="en_mr5_polisemia" corpusId="legacy-corpus-migration" documentId="" language="en" mrId="mr5_polisemia" operator="POLYSEMY_CONTRAST" mutationApplied="true" transformationValid="false" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" notes="MIGRATED UNREVIEWED from en_mr5_polisemia_followup.model. Original modifiedSpans='[[0,6],[8,8],[9,9],[19,22],[23,25],[26,28],[30,31],[36,41],[42,44],[45,47],[48,50],[51,53]]'; recomputed from text. Original notes='Sourced directly from the TFG controlled triplet mr5_bank; judge margin checked at runtime.'. Review transformation, offsets, semantics and judge evidence before use.">
+  <source role="SOURCE" text="I opened an account at the bank to save money and get a card." language="en" />
+  <followup role="FOLLOWUP" text="We sat on the bank of the river and watched the boats." language="en" />
+  <control role="CONTROL" text="I went to the bank to open an account so I could save and get a card." language="en" />
+  <mutation operator="POLYSEMY_CONTRAST" intensity="1.0" seed="2026" applied="true" validInContext="false">
+    <edits start="0" end="2" operation="POLYSEMY_CONTRAST" />
+    <edits start="3" end="6" operation="POLYSEMY_CONTRAST" />
+    <edits start="7" end="9" operation="POLYSEMY_CONTRAST" />
+    <edits start="19" end="21" operation="POLYSEMY_CONTRAST" />
+    <edits start="22" end="25" operation="POLYSEMY_CONTRAST" />
+    <edits start="26" end="31" operation="POLYSEMY_CONTRAST" />
+    <edits start="36" end="43" operation="POLYSEMY_CONTRAST" />
+    <edits start="44" end="47" operation="POLYSEMY_CONTRAST" />
+    <edits start="48" end="54" operation="POLYSEMY_CONTRAST" />
+  </mutation>
+  <judge model="unspecified" scoreControl="0.0" scoreContrast="0.0" margin="0.05" approved="false" />
+  <provenance dataset="Legacy nldoc Corpus fixtures" datasetVersion="" language="en" licence="" sourceURI="" split="" sampleId="en_mr5_polisemia_followup" generator="migrate_legacy_cases.py (migration only; no oracle)" generatorVersion="" reviewer="" reviewDate="" />
+</nldoc:MetamorphicCase>

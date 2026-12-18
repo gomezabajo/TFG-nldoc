@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="en_mr7_ambiguedad" caseId="en_mr7_ambiguedad_followup" familyId="en_mr7_ambiguedad" corpusId="legacy-corpus-migration" documentId="" language="en" mrId="mr7_ambiguedad" operator="AMBIGUITY_CONTRAST" mutationApplied="true" transformationValid="false" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" notes="MIGRATED UNREVIEWED from en_mr7_ambiguedad_followup.model. Original modifiedSpans='[[3,3],[10,16],[17,18],[19,20],[25,31],[32,42]]'; recomputed from text. Original notes='Sourced directly from the TFG controlled triplet mr7_mouse; judge margin checked at runtime.'. Review transformation, offsets, semantics and judge evidence before use.">
+  <source role="SOURCE" text="The wireless mouse stopped responding to the computer." language="en" />
+  <followup role="FOLLOWUP" text="The mouse ran out of the barn at nightfall." language="en" />
+  <control role="CONTROL" text="The cordless mouse no longer works with the computer." language="en" />
+  <mutation operator="AMBIGUITY_CONTRAST" intensity="1.0" seed="2026" applied="true" validInContext="false">
+    <edits start="3" end="3" operation="AMBIGUITY_CONTRAST" />
+    <edits start="10" end="13" operation="AMBIGUITY_CONTRAST" />
+    <edits start="14" end="17" operation="AMBIGUITY_CONTRAST" />
+    <edits start="18" end="20" operation="AMBIGUITY_CONTRAST" />
+    <edits start="25" end="43" operation="AMBIGUITY_CONTRAST" />
+  </mutation>
+  <judge model="unspecified" scoreControl="0.0" scoreContrast="0.0" margin="0.05" approved="false" />
+  <provenance dataset="Legacy nldoc Corpus fixtures" datasetVersion="" language="en" licence="" sourceURI="" split="" sampleId="en_mr7_ambiguedad_followup" generator="migrate_legacy_cases.py (migration only; no oracle)" generatorVersion="" reviewer="" reviewDate="" />
+</nldoc:MetamorphicCase>

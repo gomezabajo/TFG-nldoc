@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="en_mr7_ambiguedad" caseId="en_mr7_ambiguedad_followup" familyId="en_mr7_ambiguedad" corpusId="illustrative-2026" language="en" mrId="mr7_ambiguedad" transformationValid="false" mutationApplied="true" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" operator="AMBIGUITY_CONTRAST" notes="Sourced directly from the TFG controlled triplet mr7_mouse; judge margin checked at runtime.">
+  <source role="SOURCE" text="The wireless mouse stopped responding to the computer." language="en" />
+  <followup role="FOLLOWUP" text="The mouse ran out of the barn at nightfall." language="en" />
+  <control role="CONTROL" text="The cordless mouse no longer works with the computer." language="en" />
+  <mutation operator="AMBIGUITY_CONTRAST" applied="true" validInContext="false" intensity="1.0" seed="2026" notes="Sourced directly from the TFG controlled triplet mr7_mouse; judge margin checked at runtime.">
+    <edits start="3" end="3" operation="AMBIGUITY_CONTRAST" />
+    <edits start="10" end="16" operation="AMBIGUITY_CONTRAST" />
+    <edits start="17" end="18" operation="AMBIGUITY_CONTRAST" />
+    <edits start="19" end="20" operation="AMBIGUITY_CONTRAST" />
+    <edits start="25" end="31" operation="AMBIGUITY_CONTRAST" />
+    <edits start="32" end="42" operation="AMBIGUITY_CONTRAST" />
+  </mutation>
+  <judge model="sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2" scoreControl="0" scoreContrast="0" margin="0.05" approved="false" notes="No judge scores: supply independently before running MR." />
+  <provenance dataset="TFG illustrative fixtures" sampleId="en_mr7_ambiguedad" language="en" generator="Sourced directly from the TFG controlled triplet mr7_mouse; judge margin checked at runtime." />
+</nldoc:MetamorphicCase>

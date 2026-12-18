@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<nldoc:Corpus xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="contract-experiment" language="es" caseId="contract_number" familyId="contract" variantKind="NUMERIC_REPLACEMENT" text="El contrato de Juan Pérez establece una fianza de 3000 € mensuales en Madrid." transformationValid="true" replacementFrom="1500" replacementTo="3000" transformationNotes="One whole numeric token replaced, not a substring."/>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="es_mr7_ambiguedad" caseId="es_mr7_ambiguedad_followup" familyId="es_mr7_ambiguedad" corpusId="illustrative-2026" language="es" mrId="mr7_ambiguedad" transformationValid="false" mutationApplied="true" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" operator="AMBIGUITY_CONTRAST" notes="Sourced directly from the TFG controlled triplet mr7_raton; judge margin checked at runtime.">
+  <source role="SOURCE" text="El ratón inalámbrico dejó de responder al ordenador." language="es" />
+  <followup role="FOLLOWUP" text="El ratón salió corriendo del granero al anochecer." language="es" />
+  <control role="CONTROL" text="El ratón sin cable ya no funciona con el ordenador." language="es" />
+  <mutation operator="AMBIGUITY_CONTRAST" applied="true" validInContext="false" intensity="1.0" seed="2026" notes="Sourced directly from the TFG controlled triplet mr7_raton; judge margin checked at runtime.">
+    <edits start="9" end="10" operation="AMBIGUITY_CONTRAST" />
+    <edits start="12" end="18" operation="AMBIGUITY_CONTRAST" />
+    <edits start="20" end="23" operation="AMBIGUITY_CONTRAST" />
+    <edits start="27" end="28" operation="AMBIGUITY_CONTRAST" />
+    <edits start="29" end="30" operation="AMBIGUITY_CONTRAST" />
+    <edits start="31" end="32" operation="AMBIGUITY_CONTRAST" />
+    <edits start="33" end="33" operation="AMBIGUITY_CONTRAST" />
+    <edits start="35" end="36" operation="AMBIGUITY_CONTRAST" />
+    <edits start="40" end="42" operation="AMBIGUITY_CONTRAST" />
+    <edits start="43" end="45" operation="AMBIGUITY_CONTRAST" />
+    <edits start="46" end="48" operation="AMBIGUITY_CONTRAST" />
+  </mutation>
+  <judge model="sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2" scoreControl="0" scoreContrast="0" margin="0.05" approved="false" notes="No judge scores: supply independently before running MR." />
+  <provenance dataset="TFG illustrative fixtures" sampleId="es_mr7_ambiguedad" language="es" generator="Sourced directly from the TFG controlled triplet mr7_raton; judge margin checked at runtime." />
+</nldoc:MetamorphicCase>

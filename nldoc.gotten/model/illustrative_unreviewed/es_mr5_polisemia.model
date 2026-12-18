@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="es_mr5_polisemia" caseId="es_mr5_polisemia_followup" familyId="es_mr5_polisemia" corpusId="illustrative-2026" language="es" mrId="mr5_polisemia" transformationValid="false" mutationApplied="true" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" operator="POLYSEMY_CONTRAST" notes="Sourced directly from the TFG controlled triplet mr5_banco; judge margin checked at runtime.">
+  <source role="SOURCE" text="Abrí una cuenta en el banco para ahorrar dinero y pedir una tarjeta." language="es" />
+  <followup role="FOLLOWUP" text="Me senté en el banco del parque para descansar y leer tranquilo." language="es" />
+  <control role="CONTROL" text="Fui al banco a abrir una cuenta para ahorrar y solicitar una tarjeta." language="es" />
+  <mutation operator="POLYSEMY_CONTRAST" applied="true" validInContext="false" intensity="1.0" seed="2026" notes="Sourced directly from the TFG controlled triplet mr5_banco; judge margin checked at runtime.">
+    <edits start="0" end="2" operation="POLYSEMY_CONTRAST" />
+    <edits start="3" end="4" operation="POLYSEMY_CONTRAST" />
+    <edits start="7" end="8" operation="POLYSEMY_CONTRAST" />
+    <edits start="21" end="32" operation="POLYSEMY_CONTRAST" />
+    <edits start="37" end="41" operation="POLYSEMY_CONTRAST" />
+    <edits start="42" end="44" operation="POLYSEMY_CONTRAST" />
+    <edits start="47" end="51" operation="POLYSEMY_CONTRAST" />
+    <edits start="53" end="53" operation="POLYSEMY_CONTRAST" />
+    <edits start="55" end="56" operation="POLYSEMY_CONTRAST" />
+    <edits start="57" end="63" operation="POLYSEMY_CONTRAST" />
+  </mutation>
+  <judge model="sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2" scoreControl="0" scoreContrast="0" margin="0.05" approved="false" notes="No judge scores: supply independently before running MR." />
+  <provenance dataset="TFG illustrative fixtures" sampleId="es_mr5_polisemia" language="es" generator="Sourced directly from the TFG controlled triplet mr5_banco; judge margin checked at runtime." />
+</nldoc:MetamorphicCase>

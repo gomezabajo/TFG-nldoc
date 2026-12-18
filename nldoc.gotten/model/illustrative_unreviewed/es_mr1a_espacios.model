@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="es_mr1a_espacios" caseId="es_mr1a_espacios_followup" familyId="es_mr1a_espacios" corpusId="illustrative-2026" language="es" mrId="mr1a_espacios" transformationValid="false" mutationApplied="true" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" operator="SPACE_INSERTION" notes="Exact tfgmt.tfgmt.mutadores.formato.espacios output for flores_dev_0004, intensity=1, seed=3770218381; applicability still requires review.">
+  <source role="SOURCE" text="Se identificó al piloto como Dilokrit Pattavee, líder de escuadrón." language="es" />
+  <followup role="FOLLOWUP" text="Se identificó al piloto como Dilokrit Pattavee,  líder de escuadrón." language="es" />
+  <mutation operator="SPACE_INSERTION" applied="true" validInContext="false" intensity="1" seed="3770218381" notes="Exact tfgmt.tfgmt.mutadores.formato.espacios output for flores_dev_0004, intensity=1, seed=3770218381; applicability still requires review.">
+    <edits start="48" end="49" operation="SPACE_INSERTION" />
+  </mutation>
+  <provenance dataset="TFG illustrative fixtures" sampleId="es_mr1a_espacios" language="es" generator="Exact tfgmt.tfgmt.mutadores.formato.espacios output for flores_dev_0004, intensity=1, seed=3770218381; applicability still requires review." />
+</nldoc:MetamorphicCase>

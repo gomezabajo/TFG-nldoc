@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nldoc:MetamorphicCase xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="en_mr3_sinonimos" caseId="en_mr3_sinonimos_followup" familyId="en_mr3_sinonimos" corpusId="illustrative-2026" language="en" mrId="mr3_sinonimos" transformationValid="false" mutationApplied="true" judgeApproved="false" judgeControl="0.0" judgeContrast="0.0" judgeDelta="0.05" alignmentMode="IDENTITY" operator="SYNONYM_REPLACEMENT" notes="Illustrative only; review before counting in the experiment.">
+  <source role="SOURCE" text="The professor explains the lesson to students." language="en" />
+  <followup role="FOLLOWUP" text="The teacher explains the lesson to students." language="en" />
+  <mutation operator="SYNONYM_REPLACEMENT" applied="true" validInContext="false" intensity="1.0" seed="2026" notes="Illustrative only; review before counting in the experiment.">
+    <edits start="4" end="5" operation="SYNONYM_REPLACEMENT" />
+    <edits start="6" end="10" operation="SYNONYM_REPLACEMENT" />
+  </mutation>
+  <provenance dataset="TFG illustrative fixtures" sampleId="en_mr3_sinonimos" language="en" generator="Illustrative only; review before counting in the experiment." />
+</nldoc:MetamorphicCase>

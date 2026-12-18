@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<nldoc:Corpus xmlns:nldoc="http://www.example.org/nldoc" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" name="contract-experiment" language="es" caseId="contract_synonym" familyId="contract" variantKind="SYNONYM" text="El contrato de Juan Pérez fija una fianza de 1500 € mensuales en Madrid." transformationValid="true" transformationNotes="Contextual synonym establece -&gt; fija; outside entities."/>

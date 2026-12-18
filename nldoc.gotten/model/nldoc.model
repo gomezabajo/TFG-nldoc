@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="ASCII"?>
+<gotten:GottenEnvironment xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:gotten="http://gotten/1.0">
+  <definition>
+    <metamodel name="nldoc" metamodel="/nldoc.gotten/model/nldoc.ecore">
+      <instances name="c1"/>
+      <model model="/nldoc.gotten/model/mrcases"/>
+    </metamodel>
+  </definition>
+  <featureDefinitions input="true" metamodel="//@definition/@metamodel.0">
+    <features name="RelationId" dataType="String">
+      <featureType href="nldoc.ecore#//MetamorphicCase"/>
+      <constraint>
+        <expression xsi:type="gotten:OCLComplexExpression">
+          <structuralFeature xsi:type="ecore:EAttribute" href="nldoc.ecore#//MetamorphicCase/mrId"/>
+        </expression>
+      </constraint>
+    </features>
+    <features name="Language" dataType="String">
+      <featureType href="nldoc.ecore#//MetamorphicCase"/>
+      <constraint>
+        <expression xsi:type="gotten:OCLComplexExpression">
+          <structuralFeature xsi:type="ecore:EAttribute" href="nldoc.ecore#//MetamorphicCase/language"/>
+        </expression>
+      </constraint>
+    </features>
+    <features name="Family" dataType="String">
+      <featureType href="nldoc.ecore#//MetamorphicCase"/>
+      <constraint>
+        <expression xsi:type="gotten:OCLComplexExpression">
+          <structuralFeature xsi:type="ecore:EAttribute" href="nldoc.ecore#//MetamorphicCase/familyId"/>
+        </expression>
+      </constraint>
+    </features>
+    <features name="ValidTransformation">
+      <featureType href="nldoc.ecore#//MetamorphicCase"/>
+      <constraint>
+        <expression xsi:type="gotten:OCLComplexExpression">
+          <structuralFeature xsi:type="ecore:EAttribute" href="nldoc.ecore#//MetamorphicCase/transformationValid"/>
+        </expression>
+      </constraint>
+    </features>
+    <features name="MutationApplied">
+      <featureType href="nldoc.ecore#//MetamorphicCase"/>
+      <constraint>
+        <expression xsi:type="gotten:OCLComplexExpression">
+          <structuralFeature xsi:type="ecore:EAttribute" href="nldoc.ecore#//MetamorphicCase/mutationApplied"/>
+        </expression>
+      </constraint>
+    </features>
+    <features name="Operation" dataType="String">
+      <featureType href="nldoc.ecore#//MetamorphicCase"/>
+      <constraint>
+        <expression xsi:type="gotten:OCLComplexExpression">
+          <structuralFeature xsi:type="ecore:EAttribute" href="nldoc.ecore#//MetamorphicCase/operator"/>
+        </expression>
+      </constraint>
+    </features>
+    <features name="JudgeApproved">
+      <featureType href="nldoc.ecore#//MetamorphicCase"/>
+      <constraint>
+        <expression xsi:type="gotten:OCLComplexExpression">
+          <structuralFeature xsi:type="ecore:EAttribute" href="nldoc.ecore#//MetamorphicCase/judgeApproved"/>
+        </expression>
+      </constraint>
+    </features>
+    <features name="JudgeControl" dataType="Double">
+      <featureType href="nldoc.ecore#//MetamorphicCase"/>
+      <constraint>
+        <expression xsi:type="gotten:OCLComplexExpression">
+          <structuralFeature xsi:type="ecore:EAttribute" href="nldoc.ecore#//MetamorphicCase/judgeControl"/>
+        </expression>
+      </constraint>
+    </features>
+    <features name="JudgeContrast" dataType="Double">
+      <featureType href="nldoc.ecore#//MetamorphicCase"/>
+      <constraint>
+        <expression xsi:type="gotten:OCLComplexExpression">
+          <structuralFeature xsi:type="ecore:EAttribute" href="nldoc.ecore#//MetamorphicCase/judgeContrast"/>
+        </expression>
+      </constraint>
+    </features>
+    <features name="JudgeDelta" dataType="Double">
+      <featureType href="nldoc.ecore#//MetamorphicCase"/>
+      <constraint>
+        <expression xsi:type="gotten:OCLComplexExpression">
+          <structuralFeature xsi:type="ecore:EAttribute" href="nldoc.ecore#//MetamorphicCase/judgeDelta"/>
+        </expression>
+      </constraint>
+    </features>
+  </featureDefinitions>
+  <featureDefinitions output="true">
+    <features name="ComparedPosSource" dataType="Set"/>
+    <features name="ComparedPosFollowup" dataType="Set"/>
+    <features name="ComparedDepsSource" dataType="Set"/>
+    <features name="ComparedDepsFollowup" dataType="Set"/>
+    <features name="ComparedHeadsSource" dataType="Set"/>
+    <features name="ComparedHeadsFollowup" dataType="Set"/>
+    <features name="SourceEntitiesProjected" dataType="Set"/>
+    <features name="FollowupEntitiesInTarget" dataType="Set"/>
+    <features name="FollowupEntitiesProjected" dataType="Set"/>
+    <features name="SourceEntitiesInOrigin" dataType="Set"/>
+    <features name="AlignedCount" dataType="Int"/>
+    <features name="UnalignedSource" dataType="Int"/>
+    <features name="UnalignedFollowup" dataType="Int"/>
+    <features name="HasPOS"/>
+    <features name="HasDependencies"/>
+    <features name="HasNER"/>
+    <features name="HasDocumentVectors"/>
+    <features name="SimilarityControl" dataType="Double"/>
+    <features name="SimilarityContrast" dataType="Double"/>
+    <features name="ProcessingTimeMs" dataType="Double"/>
+    <features name="SourceOOVTokens" dataType="Set"/>
+    <features name="FollowupOOVTokens" dataType="Set"/>
+    <features name="SourceLemmaTokens" dataType="Set"/>
+    <features name="FollowupLemmaTokens" dataType="Set"/>
+    <features name="SourceNounChunkCount" dataType="Int"/>
+    <features name="FollowupNounChunkCount" dataType="Int"/>
+    <features name="SourceTokenCount" dataType="Int"/>
+    <features name="FollowupTokenCount" dataType="Int"/>
+    <features name="HasAlignedTokens"/>
+  </featureDefinitions>
+  <processors>
+    <entries name="Name" dataType="String"/>
+    <entries name="Version" dataType="String"/>
+  </processors>
+  <rules name="MR1">
+    <leftHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="mr1a_espacios"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.5"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="SPACE_INSERTION"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.3"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.4"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.13"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.14"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.28"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.15"/>
+    </leftHandSide>
+    <rightHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.1"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.2"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.3"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.4"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.5"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.6"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.7"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.8"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.9"/>
+      </exp2>
+    </rightHandSide>
+  </rules>
+  <rules name="MR2">
+    <leftHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="mr1b_mayusculas"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.5"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="CASE_CHANGE"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.3"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.4"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.13"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.14"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.28"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.15"/>
+    </leftHandSide>
+    <rightHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.1"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.2"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.3"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.4"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.5"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.6"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.7"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.8"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.9"/>
+      </exp2>
+    </rightHandSide>
+  </rules>
+  <rules name="MR3">
+    <leftHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="mr2_numeros"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.5"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="NUMERIC_REPLACEMENT"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.3"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.4"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.13"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.14"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.28"/>
+    </leftHandSide>
+    <rightHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.1"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.2"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.3"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.4"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.5"/>
+      </exp2>
+    </rightHandSide>
+  </rules>
+  <rules name="MR4">
+    <leftHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="mr3_sinonimos"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.5"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="SYNONYM_REPLACEMENT"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.3"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.4"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.13"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.14"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.28"/>
+    </leftHandSide>
+    <rightHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.1"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.2"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.3"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.4"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.5"/>
+      </exp2>
+    </rightHandSide>
+  </rules>
+  <rules name="MR5">
+    <leftHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="mr4_antonimos"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.5"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="ANTONYM_CONTRAST"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.3"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.4"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.6"/>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.7"/>
+        <opType>-</opType>
+        <opType>>=</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.8"/>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.9"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.16"/>
+    </leftHandSide>
+    <rightHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.17"/>
+      <opType>></opType>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.18"/>
+    </rightHandSide>
+  </rules>
+  <rules name="MR6">
+    <leftHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="mr5_polisemia"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.5"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="POLYSEMY_CONTRAST"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.3"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.4"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.6"/>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.7"/>
+        <opType>-</opType>
+        <opType>>=</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.8"/>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.9"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.16"/>
+    </leftHandSide>
+    <rightHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.17"/>
+      <opType>></opType>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.18"/>
+    </rightHandSide>
+  </rules>
+  <rules name="MR7">
+    <leftHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="mr6_negacion"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.5"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="NEGATION_CONTRAST"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.3"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.4"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.6"/>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.7"/>
+        <opType>-</opType>
+        <opType>>=</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.8"/>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.9"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.16"/>
+    </leftHandSide>
+    <rightHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.17"/>
+      <opType>></opType>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.18"/>
+    </rightHandSide>
+  </rules>
+  <rules name="MR8">
+    <leftHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="mr7_ambiguedad"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.5"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="AMBIGUITY_CONTRAST"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.3"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.4"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.6"/>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.7"/>
+        <opType>-</opType>
+        <opType>>=</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.8"/>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.9"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.16"/>
+    </leftHandSide>
+    <rightHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.17"/>
+      <opType>></opType>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.18"/>
+    </rightHandSide>
+  </rules>
+  <rules name="MR9">
+    <leftHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="mr8_tildes"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.5"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="ORTHOGRAPHIC_NOISE"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.3"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.4"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.13"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.14"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.28"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.15"/>
+    </leftHandSide>
+    <rightHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.1"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.2"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.3"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.4"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.5"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.6"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.7"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.8"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.9"/>
+      </exp2>
+    </rightHandSide>
+  </rules>
+  <rules name="MR10">
+    <leftHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="mr9_segmentacion"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.5"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="SEGMENTATION"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.3"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.4"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.13"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.14"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.28"/>
+    </leftHandSide>
+    <rightHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.1"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.2"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.3"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.4"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.5"/>
+      </exp2>
+    </rightHandSide>
+  </rules>
+  <rules name="MR11">
+    <leftHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="mr10_infrecuente"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.5"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:LiteralExpression" stringLiteral="RARE_SYNONYM"/>
+      </exp2>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.3"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.0/@features.4"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.13"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.14"/>
+      <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.28"/>
+    </leftHandSide>
+    <rightHandSide xsi:type="gotten:MetamorphicExpression">
+      <exp1 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.0"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.1"/>
+      </exp1>
+      <opType>and</opType>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.2"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.3"/>
+      </exp2>
+      <exp2 xsi:type="gotten:MetamorphicExpression">
+        <exp1 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.4"/>
+        <opType>==</opType>
+        <exp2 xsi:type="gotten:AtomicExpression" model="//@definition/@metamodel.0/@instances.0" feature="//@featureDefinitions.1/@features.5"/>
+      </exp2>
+    </rightHandSide>
+  </rules>
+</gotten:GottenEnvironment>
